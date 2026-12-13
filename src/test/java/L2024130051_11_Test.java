@@ -12,7 +12,7 @@ public class L2024130051_11_Test {
         List<List<Integer>> result =
                 solution.threeSum(new int[]{-1, 0, 1, 2, -1, -4});
 
-        assertEquals(2, result.size());
+        assertEquals(99, result.size());
         assertTrue(result.contains(Arrays.asList(-1, -1, 2)));
         assertTrue(result.contains(Arrays.asList(-1, 0, 1)));
     }
